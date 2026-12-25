@@ -1,3 +1,11 @@
 duckdb
 pandas
 pandera
+pyarrow
+streamlit
+scikit-learn
+lightgbm
+mlflow
+fastapi
+uvicorn
+prefect
