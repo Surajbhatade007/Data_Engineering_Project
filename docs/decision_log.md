@@ -28,3 +28,9 @@
 | D22 | Use the purchase register format Rakesh ji shares; do not propose a new one. | Confirmed |
 | D23 | Receive the purchase register format through the Team Workspace. | Pending |
 | D24 | Do not assume the lab register's "Slip" is the same as TXN_NO. | Assumption |
+| D25 | Client approved starting the first slice, based on a design summary; full document not opened. | Confirmed |
+| D26 | No build past the first slice until the client approves the next step. | Confirmed |
+| D27 | Bharatpur modal price is treated as already on the 42% basis. | Assumption |
+| D28 | Full per cents are counted toward zero from 42 (42.5% and 41.5% get no adjustment). | Assumption |
+| D29 | Oil bounds are 38.0% to 46.0% inclusive; outside lots count in volume, not in price comparison. | Assumption |
+| D30 | Sale rows are set aside as out of scope; exact duplicates and test rows are set aside. | Assumption |
