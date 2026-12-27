@@ -30,7 +30,11 @@
 | D24 | Do not assume the lab register's "Slip" is the same as TXN_NO. | Assumption |
 | D25 | Client approved starting the first slice, based on a design summary; full document not opened. | Confirmed |
 | D26 | No build past the first slice until the client approves the next step. | Confirmed |
-| D27 | Bharatpur modal price is treated as already on the 42% basis. | Assumption |
+| D27 | Bharatpur modal price is treated as already on the 42% basis. | Assumption: unconfirmed, accepted by client for now (27 Dec 2026) |
 | D28 | Full per cents are counted toward zero from 42 (42.5% and 41.5% get no adjustment). | Assumption |
-| D29 | Oil bounds are 38.0% to 46.0% inclusive; outside lots count in volume, not in price comparison. | Assumption |
+| D29 | Oil bounds are 38.0% to 46.0% inclusive; outside lots count in volume, not in price comparison. | Assumption: unconfirmed |
 | D30 | Sale rows are set aside as out of scope; exact duplicates and test rows are set aside. | Assumption |
+| D31 | 27 Dec 2026: client cleared the first slice, based on the revised text and summary; full document not opened. No build past it until she approves the next step. | Confirmed |
+| D32 | Blank moisture gets no weight deduction and is flagged. | Assumption |
+| D33 | Sarson, SARSO, Mustard and Rai are all mustard. | Assumption |
+| D34 | Year-first dates are read as written; all others are read day-first. | Assumption |
