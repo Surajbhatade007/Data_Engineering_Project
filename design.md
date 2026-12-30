@@ -46,3 +46,11 @@ Validation rules run via **pandera** / **Great Expectations** before writing to 
 - **Completeness check:** All 12 monthly input files loaded with expected row counts and no missing months; mandi test results matched against mandi purchase records with unmatched counts logged.
 - **Referential check:** Procurement dates align with available Bharatpur benchmark price dates.
 - **Privacy & PII check:** Automated verification ensuring no farmer names, phone numbers, or other personally identifiable information (PII) are present in any clean, mart, or dashboard output table.
+
+---
+
+**Mandi test results:** each mandi lot's test result is read from its own row. A lot with no test result is not compared on the oil basis. It still counts in volume and is listed separately with the reason "not tested".
+
+**Bharatpur benchmark (unconfirmed assumption):** we treat the modal price as already on a 42% oil basis. The client has not confirmed this.
+
+**Row accounting:** the current data has 4,468 rows. Every row ends as loaded, corrected, or set aside with a reason. raw_rows = clean_rows + duplicate_rows_removed + quarantined_rows, where clean_rows covers loaded and corrected rows, and the other two are set aside.
